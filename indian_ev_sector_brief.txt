@@ -1,0 +1,13 @@
+## Investment Brief: Indian EV Sector Outlook (FY24-25)
+
+### Thesis: Strategic Opportunity with Near-Term Headwinds
+
+The Indian Electric Vehicle (EV) sector presents a compelling long-term growth opportunity, driven by aggressive unit sales projections and a significant push for charging infrastructure. While the immediate fiscal year (FY24-25) navigates a transition from the substantial FAME-II subsidies to the temporary Electric Mobility Promotion Scheme 2024 (EMPS 2024), this period is crucial for market consolidation and infrastructure build-out. The underlying demand and policy direction indicate a structural shift towards electric mobility, making this sector a strategic focus for future capital deployment, despite near-term policy uncertainties.
+
+### The Math: Growth vs. Cost Pressures
+
+The numbers underscore robust potential alongside critical challenges. Unit sales are projected to grow at a Compound Annual Growth Rate (CAGR) of 35-40% until 2027, potentially reaching 40.7% from 2025-2030. This growth is supported by a planned expansion to 22,100 DC fast chargers for four-wheelers and 48,400 two/three-wheeler chargers by March 2026, aiming for 1.3 million charging stations by 2030. However, the Rs. 500 Crore EMPS 2024, effective for only four months, pales against the concluded Rs. 10,000 Crore FAME-II. Furthermore, battery costs, representing 75-80% of Li-ion battery expense (₹15,000-₹20,000/kWh), expose domestic players to global supply chain volatility and aggressive pricing from Chinese competitors who already hold nearly one-third of the market.
+
+### The Action: Hold and Observe
+
+Given the strong growth trajectory tempered by immediate subsidy uncertainty and intense cost pressures, we recommend a **HOLD** rating on the Indian EV sector for now. While the long-term outlook remains positive, significant near-term headwinds warrant caution. Our position will be re-evaluated based on three critical triggers: first, clarity on a substantial, long-term subsidy framework beyond July 2024; second, demonstrable progress in domestic battery manufacturing and a significant reduction in cell import reliance; and third, evidence of domestic players effectively countering the aggressive pricing and market penetration strategies of Chinese manufacturers. Until these uncertainties are addressed, capital allocation should remain on the sidelines, observing market evolution.
